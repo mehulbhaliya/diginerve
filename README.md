@@ -22,7 +22,7 @@ Single-file, responsive lead page for Ophthalmology MD (Version 2.0), built on t
 - Numbers come from the live Ophthalmology product page (read 20 Nov 2026): 230+ hours, 415+ videos, 390+ notes, 6,000+ questions, 100+ OSCE stations, 700+ Key References, 290+ Diagnosis & Treatments, 150+ drug chart.
 - No faculty count is stated (the live page says both 65+ and 55).
 - No price, no competitor table.
-- Testimonials are copied from the live product page.
+- Testimonials are copied from the live product page, with the reviewers' supplied photos (square face crops).
 - Images are the team's own Ophthalmology assets (app screens, printed-notes cover, Dr. Wise card, Chief Editor banner). The phone screenshot was edited: the user greeting and the time-bound "10% OFF / free printed notes" banner were replaced with a plain Ophthalmology MD Version 2.0 panel.
 - Chief Editor credentials follow the supplied banner (DO, DNB, FRCOphth; Academic Director, Aravind Eye Care System). The master course register says DNB, FRCO and Director, so the content team should confirm which is current.
 - Not used: the question-screen image (it shows an immunology question, not Ophthalmology).
