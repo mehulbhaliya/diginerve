@@ -26,15 +26,17 @@ Single-file, responsive lead page for Ophthalmology MD (Version 2.0), built on t
 - Images are the team's own Ophthalmology assets (app screens, printed-notes cover, Dr. Wise card, Chief Editor banner). The phone screenshot was edited: the user greeting and the time-bound "10% OFF / free printed notes" banner were replaced with a plain Ophthalmology MD Version 2.0 panel.
 - Chief Editor credentials follow the supplied banner (DO, DNB, FRCOphth; Academic Director, Aravind Eye Care System). The master course register says DNB, FRCO and Director, so the content team should confirm which is current.
 - Not used: the question-screen image (it shows an immunology question, not Ophthalmology).
-- Open: one-line content-team confirmation of the Peyman's textbook line; Aravind logo clearance (logo not used); sample lecture video and sample notes preview are not in the page yet.
+- The sample lecture is the DigiNerve YouTube video `zW8lZNoHNv4` (glaucoma case, Dr N. Venkatesh Prajna); the thumbnail is the video's own.
+- Open: one-line content-team confirmation of the Peyman's textbook line; Aravind logo clearance (logo not used); sample notes preview is not in the page yet.
 
 ## Architecture map (OBGYN reference to Ophthalmology page)
 
 | Section | OBGYN reference | Ophthalmology page |
 |---|---|---|
-| Trust bar, nav, hero | Same | Same, Ophthalmology copy, Chief Editor chip, app screenshot as hero art |
+| Trust bar, nav | Same | Same, Ophthalmology copy |
+| First fold | Light hero, brochure button, form lower on the page | Dark photo hero with the two-step form above the fold; same OTP flow |
 | Stats strip | 6,000+ / 200+ / 420 / 285+ | 6,000+ / 100+ / 415+ / 230+ |
-| Sample video | Yes | Left out (no sample video yet) |
+| Sample video | Yes | Yes (YouTube sample lecture) |
 | Why you need this course (4 rows) | OBGYN rows | Same four-row pattern, Ophthalmology rows |
 | Comparison table | Yes | Left out (no competitor comparisons) |
 | Everything you practise with + printed notes | 9 tiles + notes card | 9 tiles + notes card |
