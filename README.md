@@ -7,6 +7,7 @@ Single-file, responsive lead page for Ophthalmology MD (Version 2.0), built on t
 | File | What it is |
 |---|---|
 | `index.html` | The page. Self-contained: CSS and images are inline. Use this one. |
+| `reference/obgyn-md-lead/` | The live OBGYN lead page (saved 30 Nov 2026) with its stylesheet and images. This is the architecture the Ophthalmology page follows. Serve the folder (for example `python -m http.server`) to view it; site head scripts were removed. |
 | `variants/figma-structure-merge.html` | Earlier variant that follows the Ophthalmology Figma layout (dark hero, tile cards, spec list). Reference only. |
 
 ## What dev needs to wire
@@ -26,3 +27,18 @@ Single-file, responsive lead page for Ophthalmology MD (Version 2.0), built on t
 - Chief Editor credentials follow the supplied banner (DO, DNB, FRCOphth; Academic Director, Aravind Eye Care System). The master course register says DNB, FRCO and Director, so the content team should confirm which is current.
 - Not used: the question-screen image (it shows an immunology question, not Ophthalmology).
 - Open: one-line content-team confirmation of the Peyman's textbook line; Aravind logo clearance (logo not used); sample lecture video and sample notes preview are not in the page yet.
+
+## Architecture map (OBGYN reference to Ophthalmology page)
+
+| Section | OBGYN reference | Ophthalmology page |
+|---|---|---|
+| Trust bar, nav, hero | Same | Same, Ophthalmology copy, Chief Editor chip, app screenshot as hero art |
+| Stats strip | 6,000+ / 200+ / 420 / 285+ | 6,000+ / 100+ / 415+ / 230+ |
+| Sample video | Yes | Left out (no sample video yet) |
+| Why you need this course (4 rows) | OBGYN rows | Same four-row pattern, Ophthalmology rows |
+| Comparison table | Yes | Left out (no competitor comparisons) |
+| Everything you practise with + printed notes | 9 tiles + notes card | 9 tiles + notes card |
+| Faculty carousel | 8 editors | One card (Chief Editor); other faculty photos not supplied |
+| Testimonials | 2 | 4, copied from the live product page |
+| Lead form | Name, phone, email, consent, OTP, course and year | Same flow; course options MD/MS, DNB, Post MD/MS |
+| About, FAQ, closing call to action, footer | Same | Same, Ophthalmology copy |
