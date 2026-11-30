@@ -22,4 +22,7 @@ Single-file, responsive lead page for Ophthalmology MD (Version 2.0), built on t
 - No faculty count is stated (the live page says both 65+ and 55).
 - No price, no competitor table.
 - Testimonials are copied from the live product page.
-- Open: one-line content-team confirmation of the Peyman's textbook line; Aravind logo clearance (logo not used); sample lecture video, sample notes and printed-notes photo are not in the page yet.
+- Images are the team's own Ophthalmology assets (app screens, printed-notes cover, Dr. Wise card, Chief Editor banner). The phone screenshot was edited: the user greeting and the time-bound "10% OFF / free printed notes" banner were replaced with a plain Ophthalmology MD Version 2.0 panel.
+- Chief Editor credentials follow the supplied banner (DO, DNB, FRCOphth; Academic Director, Aravind Eye Care System). The master course register says DNB, FRCO and Director, so the content team should confirm which is current.
+- Not used: the question-screen image (it shows an immunology question, not Ophthalmology).
+- Open: one-line content-team confirmation of the Peyman's textbook line; Aravind logo clearance (logo not used); sample lecture video and sample notes preview are not in the page yet.
