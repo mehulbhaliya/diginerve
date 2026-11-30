@@ -819,6 +819,17 @@ footer{background:var(--deep);color:#7E93AC;font-size:12px;padding:22px 22px 100
   .next3 li{flex-direction:column;align-items:flex-start;gap:8px;font-size:13.5px}
   .fold .fcard{padding:28px 26px}
 }
+
+/* ---- testimonials: all reviews in a horizontal swipe rail on mobile ---- */
+.tdots{display:none}
+@media(max-width:600px){
+  .tgrid{display:flex!important;max-width:none;overflow-x:auto;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;scroll-snap-type:x mandatory;gap:12px;margin:30px -20px 0;padding:4px 20px 10px;scrollbar-width:none}
+  .tgrid::-webkit-scrollbar{display:none}
+  .tgrid .tq,.tgrid .tq:nth-child(n+2){display:block!important;flex:0 0 86%;scroll-snap-align:start}
+  .tdots{display:flex;gap:7px;justify-content:center;margin-top:6px}
+  .tdots i{width:7px;height:7px;border-radius:50%;background:#C9D6E5;transition:.2s}
+  .tdots i.on{background:var(--blue);width:20px;border-radius:7px}
+}
 .vidcap{text-align:center;color:var(--muted);font-size:13.5px;margin-top:14px;max-width:56ch;margin-left:auto;margin-right:auto}
 .vidwrap{max-width:760px!important}
 .vidcard{padding:0;box-shadow:0 18px 42px rgba(12,27,49,.18)}
@@ -1620,6 +1631,21 @@ footer{background:var(--deep);color:#7E93AC;font-size:12px;padding:22px 22px 100
     this.textContent = faqOpen ? 'Show fewer questions ↑' : 'View more questions ↓';
     track('faq_view_more', {expanded:faqOpen});
   });
+
+
+  // Testimonials: dots that follow the swipe rail on mobile
+  var tg = root.querySelector('.tgrid');
+  if (tg) {
+    var cards = [].slice.call(tg.children);
+    var dots = root.createElement('div'); dots.className = 'tdots'; dots.setAttribute('aria-hidden','true');
+    cards.forEach(function(c,i){ var d = root.createElement('i'); if(i===0) d.className='on'; dots.appendChild(d); });
+    tg.parentNode.insertBefore(dots, tg.nextSibling);
+    tg.addEventListener('scroll', function(){
+      var step = cards[0].offsetWidth + 12;
+      var idx = Math.min(cards.length-1, Math.max(0, Math.round(tg.scrollLeft / step)));
+      [].slice.call(dots.children).forEach(function(d,i){ d.classList.toggle('on', i===idx); });
+    }, {passive:true});
+  }
 
   render();
   restoreLeadSession();
