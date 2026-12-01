@@ -95,3 +95,7 @@ Notes for the team:
 - Headline set to "Ophthalmology is visual. Your prep should be too." (keeps the specialty word; replaces the "cases or surgeries" question). Everything else in the fold is unchanged.
 - Headline set to "You can't see every Ophthalmology case or surgery. The exam still asks about them." On mobile the headline is 24.5px with slightly tighter fold spacing so the form button still ends inside a 375x812 screen (802px).
 - Fold text cut: headline "Can't see every Ophthalmology case? The exam still asks." (56 characters, was 82), lead-in "Learn it C.L.E.A.R.", form sub-line "Tell us your year. We'll map your plan." The form button now ends at 661px on a 375x812 screen.
+
+### Update 2 Dec 2026 (Ophthalmology fold: headline and E.X.A.M.S.)
+- Headline: "Learn Ophthalmology the way it's examined." Mnemonic changed from C.L.E.A.R. to E.X.A.M.S. so it matches the headline: E Exam questions, X eXamine real cases, A Ask Dr. Wise, M Mock OSCEs, S Surgery videos. Lead-in on mobile: "The DigiNerve way: E.X.A.M.S." The desktop sub-line spells out the five parts. Form: "Get your E.X.A.M.S. plan", button "Get My E.X.A.M.S. Plan". Live Classes no longer has a tile in the fold (it stays in the page body).
+- Form button ends at 785px on a 375x812 screen.
