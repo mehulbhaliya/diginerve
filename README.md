@@ -63,3 +63,8 @@ Notes for the team:
 - Pediatrics: "10 years of PYQs" in the printed notes card and the step-2 course options need sign-off. The live page badge shows Version 1.
 - Both pages use the same form endpoints and dataLayer events as the other pages (`specialization` = Orthopedics / Pediatrics, `contentGroup` = PostGrad).
 - Orthopedics and Pediatrics are different courses, so comparing them is not a clean style test. For a clean test, build each course in both styles.
+
+### Update 1 Dec 2026 (later)
+- Orthopedics: CTA is "Get Course Guidance" everywhere (hero, sticky bar, form buttons). On mobile the first-fold image is Dr Vivek Pandey's banner. Testimonials are the five reviews on the live Orthopedics product page, with the reviewers' own photos (square face crops). The WhatsApp success message still mentions the brochure because that is what the shared backend sends; confirm with dev.
+- Pediatrics: the "See the cases" row now shows the app's quiz screen, and the "Practise like the exam" row shows the test series screen. No testimonials: neither the Residency nor the Residency + SS live Pediatrics page has any.
+- The Orthopedics banner carries "6,000+ questions / 100+ OSCEs", which does not match the page's own stats strip. Content team to confirm which numbers are current.
