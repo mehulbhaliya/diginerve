@@ -68,3 +68,9 @@ Notes for the team:
 - Orthopedics: CTA is "Get Course Guidance" everywhere (hero, sticky bar, form buttons). On mobile the first-fold image is Dr Vivek Pandey's banner. Testimonials are the five reviews on the live Orthopedics product page, with the reviewers' own photos (square face crops). The WhatsApp success message still mentions the brochure because that is what the shared backend sends; confirm with dev.
 - Pediatrics: the "See the cases" row now shows the app's quiz screen, and the "Practise like the exam" row shows the test series screen. No testimonials: neither the Residency nor the Residency + SS live Pediatrics page has any.
 - The Orthopedics banner carries "6,000+ questions / 100+ OSCEs", which does not match the page's own stats strip. Content team to confirm which numbers are current.
+
+### Update 1 Dec 2026 (course PPT assets)
+- All three pages have a new "A glimpse of the lectures" section right after the sample video: short muted looping clips cut from the course PPT lecture videos (Ortho 3, Pediatrics 2, Ophthalmology 2), lazy-loaded, with a speaker button for sound. Clips and posters live in each page's `clips/` folder (about 100 to 500 KB each), so the page is no longer a single file: publish the `clips/` folder with `index.html`.
+- Pediatrics also shows the PG Textbook of Pediatrics cover (Jaypee's own book). The Nelson cover is not used because it is a third-party publisher image; Nelson is named in text.
+- Ophthalmology lower form now says "Get free course guidance" and uses "Get Course Guidance" labels, matching the other two pages.
+- Not used: phone screen recordings from the Ortho PPT (they open on loading screens and empty answer boxes), competitor and price slides (no competitor comparisons or price on the pages), and the Ortho banner numbers.
