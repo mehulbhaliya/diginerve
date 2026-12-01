@@ -44,3 +44,19 @@ Single-file, responsive lead page for Ophthalmology MD (Version 2.0), built on t
 | Testimonials | 2 | 4, copied from the live product page |
 | Lead form | Name, phone, email, consent, OTP, course and year | Same flow; course options MD/MS, DNB, Post MD/MS |
 | About, FAQ, closing call to action, footer | Same | Same, Ophthalmology copy |
+
+## A/B pair: Orthopedics and Pediatrics (added 1 Dec 2026)
+
+| Page | Style | Path |
+|---|---|---|
+| Orthopedics MS | Same as the OBGYN lead page (light hero) | `orthopedics-ms/index.html` |
+| Pediatrics MD (Residency) | Same as the Ophthalmology page (dark hero, form above the fold) | `pediatrics-md/index.html` |
+
+Preview: https://mehulbhaliya.github.io/diginerve/orthopedics-ms/ and https://mehulbhaliya.github.io/diginerve/pediatrics-md/
+
+Notes for the team:
+- Pediatrics is built for the Residency product only. There are no testimonials (none supplied, none on the live page).
+- Orthopedics: the banner numbers (6,000+ / 100+) are not used; the sample video title on YouTube says "UnderGrads", confirm it suits a PG page; the line about Dr Pandey's authored books needs content-team confirmation.
+- Pediatrics: "10 years of PYQs" in the printed notes card and the step-2 course options need sign-off. The live page badge shows Version 1.
+- Both pages use the same form endpoints and dataLayer events as the other pages (`specialization` = Orthopedics / Pediatrics, `contentGroup` = PostGrad).
+- Orthopedics and Pediatrics are different courses, so comparing them is not a clean style test. For a clean test, build each course in both styles.
