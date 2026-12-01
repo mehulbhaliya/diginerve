@@ -6,7 +6,8 @@ Single-file, responsive lead page for Ophthalmology MD (Version 2.0), built on t
 
 | File | What it is |
 |---|---|
-| `index.html` | The page. Self-contained: CSS and images are inline. Use this one. |
+| `ophthalmology-md/index.html` | The Ophthalmology page. Self-contained: CSS and images are inline. Use this one. |
+| `index.html` | Hub page linking all pages (noindex). |
 | `reference/obgyn-md-lead/` | The live OBGYN lead page (saved 30 Nov 2026) with its stylesheet and images. This is the architecture the Ophthalmology page follows. Serve the folder (for example `python -m http.server`) to view it; site head scripts were removed. |
 | `variants/figma-structure-merge.html` | Earlier variant that follows the Ophthalmology Figma layout (dark hero, tile cards, spec list). Reference only. |
 
@@ -51,6 +52,8 @@ Single-file, responsive lead page for Ophthalmology MD (Version 2.0), built on t
 |---|---|---|
 | Orthopedics MS | Same as the OBGYN lead page (light hero) | `orthopedics-ms/index.html` |
 | Pediatrics MD (Residency) | Same as the Ophthalmology page (dark hero, form above the fold) | `pediatrics-md/index.html` |
+
+Ophthalmology MD (moved 1 Dec 2026): https://mehulbhaliya.github.io/diginerve/ophthalmology-md/
 
 Preview: https://mehulbhaliya.github.io/diginerve/orthopedics-ms/ and https://mehulbhaliya.github.io/diginerve/pediatrics-md/
 
