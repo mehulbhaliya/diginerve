@@ -84,3 +84,7 @@ Notes for the team:
 - Headline is now "Know the theory. Still blank in the viva?" with the lead-in "Here is what closes the gap:" and four proof pills: Surgery, step by step / Real cases, not slides / 100+ OSCE stations / 6,000+ questions (numbers from the live Ophthalmology page). Desktop sub-line matches.
 - Form heading is "Get your viva-ready plan", sub-line "Tell us your year. We map the course to your exam.", button "Show Me My Plan". Tracking names are unchanged (form_name stays "Get Course Guidance"). The nav button still says "Get Course Guidance".
 - On a 375x812 phone the form button now ends at 801px, inside the first screen.
+
+### Update 2 Dec 2026 (Ophthalmology fold copy, competitor-led rewrite)
+- The "viva" headline was replaced after a read of the competitor ad research (Meta Ad Library, 26 Mar to 26 Sep 2026) and two live competitor pages. The long-running competitor ads name a plain situation ("Between OPD, duties & clinics... when are you supposed to revise?") or a concrete object; clever hooks and abstract lead-ins do not appear among them.
+- Fold now: call-out "For MD and DNB Ophthalmology residents", headline "No time to study between OPD and OT?", pills Short exam videos / Surgery step by step / Real cases, not slides / OSCE stations (no numbers: they sit in the stats strip below). Form: "Get a plan that fits your duty hours", button "Get My Plan". Tracking names unchanged.
