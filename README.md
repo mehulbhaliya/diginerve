@@ -79,3 +79,8 @@ Notes for the team:
 
 ### Update 2 Dec 2026 (Pediatrics testimonials)
 - Pediatrics now has three testimonials from the ads sheet (Dr. Raveendran, Dr. Sudipta Debnath, Dr. Surbhi Singhal) in the same swipe rail as Ophthalmology. No photos were supplied, so the cards use initials. One edit: an em dash in the second quote became a comma. The second quote says "Premium Course"; confirm that is the Residency product.
+
+### Update 2 Dec 2026 (Ophthalmology first-fold copy)
+- Headline is now "Know the theory. Still blank in the viva?" with the lead-in "Here is what closes the gap:" and four proof pills: Surgery, step by step / Real cases, not slides / 100+ OSCE stations / 6,000+ questions (numbers from the live Ophthalmology page). Desktop sub-line matches.
+- Form heading is "Get your viva-ready plan", sub-line "Tell us your year. We map the course to your exam.", button "Show Me My Plan". Tracking names are unchanged (form_name stays "Get Course Guidance"). The nav button still says "Get Course Guidance".
+- On a 375x812 phone the form button now ends at 801px, inside the first screen.
