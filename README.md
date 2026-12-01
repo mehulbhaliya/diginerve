@@ -94,3 +94,4 @@ Notes for the team:
 - Form: "Get your C.L.E.A.R. study plan", button "Get My C.L.E.A.R. Plan". Tracking names unchanged.
 - Headline set to "Ophthalmology is visual. Your prep should be too." (keeps the specialty word; replaces the "cases or surgeries" question). Everything else in the fold is unchanged.
 - Headline set to "You can't see every Ophthalmology case or surgery. The exam still asks about them." On mobile the headline is 24.5px with slightly tighter fold spacing so the form button still ends inside a 375x812 screen (802px).
+- Fold text cut: headline "Can't see every Ophthalmology case? The exam still asks." (56 characters, was 82), lead-in "Learn it C.L.E.A.R.", form sub-line "Tell us your year. We'll map your plan." The form button now ends at 661px on a 375x812 screen.
