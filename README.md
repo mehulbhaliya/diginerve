@@ -76,3 +76,6 @@ Notes for the team:
 
 ### Update 1 Dec 2026 (Ortho desktop hero)
 - Orthopedics desktop hero image is the app home screen with the "Test Series" chip. The supplied image was edited: the user greeting and the time-bound "10% OFF + free printed notes" text were removed, the "6,000+" chip now reads "5,750+" to match the stats strip, and the "OSCE Glaucoma" Continue Learning title was replaced with "Biomechanics of hip" (a title already visible in the same screen). Content team should confirm the edits are acceptable.
+
+### Update 2 Dec 2026 (Pediatrics testimonials)
+- Pediatrics now has three testimonials from the ads sheet (Dr. Raveendran, Dr. Sudipta Debnath, Dr. Surbhi Singhal) in the same swipe rail as Ophthalmology. No photos were supplied, so the cards use initials. One edit: an em dash in the second quote became a comma. The second quote says "Premium Course"; confirm that is the Residency product.
