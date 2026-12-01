@@ -996,36 +996,6 @@ footer{background:var(--deep);color:#7E93AC;font-size:12px;padding:22px 22px 100
     <p class="vidcap" data-reveal="">Sample video lecture: describing clinical findings in a glaucoma case, by Dr N. Venkatesh Prajna.</p>
   </div>
 </section>
-<section data-sec="" id="clips">
-  <div data-in="">
-    <div class="center" data-reveal="">
-      <div class="eyebrow">Inside the classroom</div>
-      <h2 class="h2">A glimpse of the lectures</h2>
-      <div class="rule"></div>
-      <p class="lede">Specialists teach the topic with the slide and the clinical picture side by side.</p>
-    </div>
-    <div class="clips" style="--n:2">
-      <figure class="clip" data-reveal=""><video muted loop playsinline preload="none" poster="clips/lec1.jpg" data-src="clips/lec1.mp4" aria-label="Symptoms: tear film and visual acuity disturbances"></video><figcaption>Symptoms: tear film and visual acuity disturbances</figcaption><button type="button" class="snd" aria-label="Turn sound on">&#128263;</button></figure>
-      <figure class="clip" data-reveal=""><video muted loop playsinline preload="none" poster="clips/lec2.jpg" data-src="clips/lec2.mp4" aria-label="Primary gaze: absence of nystagmus"></video><figcaption>Primary gaze: absence of nystagmus</figcaption><button type="button" class="snd" aria-label="Turn sound on">&#128263;</button></figure>
-    </div>
-    <p class="clips-note">Short clips from the course lectures. Tap the speaker for sound.</p>
-
-  </div>
-</section>
-<style id="clips-css">
-.clips{display:grid;gap:16px;margin-top:28px}
-.clip{position:relative;border-radius:16px;overflow:hidden;background:#0C1B31;box-shadow:0 10px 30px rgba(18,35,60,.14)}
-.clip video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:#0C1B31}
-.clip figcaption{position:static;background:#0C1B31;color:#fff;font-size:13.5px;font-weight:600;line-height:1.35;padding:11px 14px}
-.clip .snd{position:absolute;right:10px;top:10px;width:36px;height:36px;border-radius:50%;border:0;background:#EE8B1F;color:#fff;font-size:16px;line-height:1;cursor:pointer}
-.clips-note{text-align:center;color:#5E718A;font-size:13.5px;margin-top:14px}
-.bookrow{display:flex;gap:18px;align-items:center;justify-content:center;margin:30px auto 0;max-width:640px;background:#fff;border:1px solid #E7EDF5;border-radius:16px;padding:16px 18px}
-.bookrow img{width:92px;height:auto;border-radius:6px;box-shadow:0 6px 16px rgba(18,35,60,.18);flex:none}
-.bookrow p{margin:0;font-size:14.5px;line-height:1.5;color:#12233C}
-@media(min-width:900px){.clips{grid-template-columns:repeat(var(--n,2),1fr);gap:20px}.clip figcaption{font-size:14px}}
-</style>
-
-
 <div id="videoModal" class="video-overlay" hidden="">
   <div class="video-modal" role="dialog" aria-modal="true" aria-label="Sample lecture video">
     <button type="button" class="video-close" id="videoModalClose" aria-label="Close video">&#10005;</button>
@@ -1739,27 +1709,5 @@ footer{background:var(--deep);color:#7E93AC;font-size:12px;padding:22px 22px 100
 </script>
 </div>
 
-<script id="clips-js">
-(function(){
-  var vs=[].slice.call(document.querySelectorAll('.clip video'));
-  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
-  function play(v){var p=v.play();if(p&&p.catch)p.catch(function(){});}
-  if(!reduce&&'IntersectionObserver' in window){
-    var io=new IntersectionObserver(function(es){es.forEach(function(e){
-      var v=e.target; if(e.isIntersecting){ if(!v.dataset.ld){v.src=v.dataset.src;v.dataset.ld=1;} play(v);} else {v.pause();}
-    });},{threshold:.35});
-    vs.forEach(function(v){io.observe(v);});
-  } else { vs.forEach(function(v){v.controls=true;}); }
-  [].forEach.call(document.querySelectorAll('.clip .snd'),function(b){
-    b.addEventListener('click',function(){
-      var v=b.parentNode.querySelector('video');
-      vs.forEach(function(o){if(o!==v)o.muted=true;});
-      if(!v.dataset.ld){v.src=v.dataset.src;v.dataset.ld=1;}
-      v.muted=!v.muted; b.textContent=v.muted?'\u{1F507}':'\u{1F50A}'; b.setAttribute('aria-label',v.muted?'Turn sound on':'Turn sound off'); play(v);
-      try{(window.dataLayer=window.dataLayer||[]).push({event:'clip_sound',clip:v.dataset.src});}catch(e){}
-    });
-  });
-})();
-</script>
 </body>
 </html>
