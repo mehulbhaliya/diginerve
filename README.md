@@ -73,3 +73,6 @@ Notes for the team:
 - The lecture-clip section built from the course PPTs was removed from all three pages (it looked odd). No `clips/` folders; every page is a single self-contained `index.html` again.
 - Orthopedics testimonials now use the same swipe rail as Ophthalmology: dots on mobile, arrows and a counter on desktop.
 - Ophthalmology lower form wording is "Get free course guidance", matching the other two pages.
+
+### Update 1 Dec 2026 (Ortho desktop hero)
+- Orthopedics desktop hero image is the app home screen with the "Test Series" chip. The supplied image was edited: the user greeting and the time-bound "10% OFF + free printed notes" text were removed, the "6,000+" chip now reads "5,750+" to match the stats strip, and the "OSCE Glaucoma" Continue Learning title was replaced with "Biomechanics of hip" (a title already visible in the same screen). Content team should confirm the edits are acceptable.
