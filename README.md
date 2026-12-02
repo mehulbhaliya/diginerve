@@ -123,3 +123,7 @@ Notes for the team:
 
 ### Update 2 Dec 2026 (Pediatrics feature blocks, same as Ophthalmology)
 - The Pediatrics "How we help busy residents" section now uses the same four PrepLadder-sized blocks: image on top, problem chip, title, metric line, four tick bullets. Mobile heights are about 585 to 620px, images about 215 to 225px, blocks stack normally (no sticky stacking). The three tablet screenshots were trimmed to the tablet. Bullets come from the live Pediatrics page and the Pediatrics course PPT: 450+ lecture notes with 10 years of university PYQs; compiled PYQ PDFs; 1,400+ PYQs; 260+ OSCE flashcards; 200+ DxTx cases with 300+ Nelson flowcharts and tables; 415+ drug entries; 900+ key references; Dr. Wise with 30+ books including 12 IAP publications; Live Classes; concise e-notes.
+
+### Update 2 Dec 2026 (Ophthalmology: fewer repeats, tighter headings)
+- Removed the "Everything you practise with" box grid (it repeated the stats strip and the feature blocks). The printed notes card stays on its own. Removed the two lead lines under the faculty and testimonial headings.
+- Headings tightened: "Sample lecture / Watch a lecture first", "Your faculty / Meet your Chief Editor", "Resident reviews / What residents say". The page is about 8,300px tall on mobile.
