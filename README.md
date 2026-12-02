@@ -151,3 +151,4 @@ Notes for the team:
 - 2026-12-02 Pediatrics editors: section titles removed; one centered card per person (photo, name, credentials) in the same rail, Chief Editor first. Dr Rakesh Lodha now appears once.
 - 2026-12-02 Pediatrics editors without a photo now show a doctor icon avatar instead of initials.
 - 2026-12-02 Pediatrics testimonials: replaced the reworded quotes with the learners' own words from the official DigiNerve testimonials page (Dr. Raveendran, Dr. Sudipta Debnath), shortened by dropping whole sentences, marked with an ellipsis. Removed the Surbhi Singhal quote because no public source was found.
+- 2026-12-02 Pediatrics testimonials shortened further (still the learners' own words).
