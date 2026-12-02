@@ -172,3 +172,4 @@ Notes for the team:
 - 2026-12-02 Medicine, Dermatology and Surgery first fold spacing evened out (logo, pill, headline, chips, banner, form).
 - 2026-12-02 Medicine, Dermatology and Surgery: chief editors banner placeholder is mobile only (hidden on desktop).
 - 2026-12-02 Medicine, Dermatology and Surgery: Dr. Wise banner image restored in the fourth feature block; the other three blocks stay placeholders.
+- 2026-12-02 Course logos: Pediatrics now uses the official combined lockup (`Creative Builder Kit/peds/lk_comb_white.png`); Ophthalmology uses the registered "Updated / Ophthalmology MD / Version 2.0" lockup (Logo Reference), recoloured white for the dark fold, so the "Updated" tag is back.
