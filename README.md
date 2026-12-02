@@ -140,3 +140,4 @@ Notes for the team:
 
 - 2026-12-02 Pediatrics fold: call-out "For residents and SS aspirants", headline "Preparing for Pediatrics MD, NEET SS or INI SS? Start here." (mobile h1 25px so the form ends at 798px).
 - 2026-12-02 Pediatrics fold: "Start here." moved to its own third line; mobile fold spacing tightened so the form still ends at 808px.
+- 2026-12-02 Orthopedics: same research-led polish as Ophthalmology and Pediatrics, keeping the OBGYN-style layout and no form in the first fold. New headline "Preparing for Orthopedics MS, NEET SS or INI SS? Start here.", four tick chips, trimmed block images with verified Ortho bullets, six non-repeating tiles, shorter headings, "Talk to a counsellor, free" lower form header.
