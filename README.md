@@ -155,3 +155,4 @@ Notes for the team:
 - 2026-12-02 Pediatrics numbers now follow the combined course page (Pediatrics Residency + SS, Version 2): 550+ hours, 745+ topics, 5,600+ QBank, 600+ recalls, 1,490+ key references, NEET SS-pattern tests; FAQ and page title updated. Ophthalmology numbers verified against the live course page; drug chart corrected from 150+ to 155+.
 - 2026-12-02 Pediatrics logo: swapped to the combined "Pediatrics Residency + SS (NEET SS + INI SS)" logo from the Pediatrics PPT (white-text version for the dark fold). Not yet confirmed by the design team; the Logo Registry still has no Pediatrics logos.
 - 2026-12-02 Pediatrics logo: fixed the "(NEET SS + INI SS)" text on the red band so it stays white and visible on the dark fold.
+- 2026-12-02 Pediatrics video block: bullets cut from 4 to 3 and shortened.
