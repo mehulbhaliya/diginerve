@@ -107,3 +107,4 @@ Notes for the team:
 - Form title changed to "Talk to a counsellor, free" (the button stays "Get Course Guidance"). Tracking names unchanged.
 - On a 375x812 phone the form button ends at 745px and the Chief Editor line starts at 782px, so part of it shows on the first screen.
 - Not applied: one-field first step (needs backend confirmation), countdowns, discounts.
+- The support line was replaced by buttons: lead-in "DigiNerve teaches it with:" and four chips (Surgery videos, Real cases, Mock OSCEs, Exam-style questions), on mobile and desktop. The form title "Talk to a counsellor, free" and the Chief Editor line stay. The form button ends at 792px on a 375x812 screen.
