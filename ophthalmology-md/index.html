@@ -930,7 +930,7 @@ footer{background:var(--deep);color:#7E93AC;font-size:12px;padding:22px 22px 100
   .slist li{font-size:14.5px}
   .pchip{font-size:12px}
 }
-</style></head>
+</style><style id="lf-title-css">.lf-title:empty{display:none}</style></head>
 <body>
 <div>
 
@@ -1402,7 +1402,7 @@ footer{background:var(--deep);color:#7E93AC;font-size:12px;padding:22px 22px 100
     forms.forEach(function(f){
       f.v.forEach(function(p,i){ p.hidden = (i+1) !== view; });
       if(view === 1){
-        f.head.textContent = 'Talk to a counsellor, free';
+        f.head.textContent = f.kind === 'lower' ? '' : 'Talk to a counsellor, free';
         f.sub.textContent = '';
       } else if(view === 2){
         f.head.textContent = 'Almost done, one last step';
