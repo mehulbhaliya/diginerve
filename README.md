@@ -158,3 +158,4 @@ Notes for the team:
 - 2026-12-02 Pediatrics video block: bullets cut from 4 to 3 and shortened.
 - 2026-12-02 Feature block bullets shortened to 2-3 per block on Ophthalmology, Pediatrics and Orthopedics.
 - 2026-12-02 Pediatrics cases block: replaced the AI-looking quiz mock-up with a real lecture frame from the course (Down syndrome learning objectives, faculty on screen).
+- 2026-12-02 Pediatrics feature blocks now use real course material: videos block = Thermogenesis in the Newborn lecture frame; practice block = cropped app test list (no AI hand photo); cases block = Down syndrome lecture frame.
