@@ -101,3 +101,9 @@ Notes for the team:
 - Form button ends at 785px on a 375x812 screen.
 - Mnemonic removed (features only). Fold now: call-out "For MD and DNB Ophthalmology residents", headline "Learn Ophthalmology the way it's examined.", four feature pills (Surgery videos, Real case lessons, Mock OSCEs, Exam-style questions), form "Get free course guidance", button "Get Course Guidance". Desktop sub-line: "Surgery videos, real case lessons, mock OSCEs and exam-style questions, taught by specialists." Form button ends at 775px on a 375x812 screen.
 - Added the connector line "DigiNerve teaches it with:" between the headline and the four feature pills (mobile), and "DigiNerve teaches it with surgery videos, real case lessons, mock OSCEs and exam-style questions, led by specialists." as the desktop sub-line. Form button ends at 802px on a 375x812 screen.
+
+### Update 2 Dec 2026 (Ophthalmology fold from the competitor research)
+- Fold structure now: audience call-out, headline "Learn Ophthalmology the way it's examined.", one support line ("DigiNerve teaches it with surgery videos, real cases, mock OSCEs and exam-style questions."), the form, then the Chief Editor line under the form. The four feature pills were removed (mobile and desktop).
+- Form title changed to "Talk to a counsellor, free" (the button stays "Get Course Guidance"). Tracking names unchanged.
+- On a 375x812 phone the form button ends at 745px and the Chief Editor line starts at 782px, so part of it shows on the first screen.
+- Not applied: one-field first step (needs backend confirmation), countdowns, discounts.
