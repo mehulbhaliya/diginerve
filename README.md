@@ -161,3 +161,4 @@ Notes for the team:
 - 2026-12-02 Headline test variants removed (not approved). Pediatrics and Ophthalmology keep their headlines; the call-out line above the headline is now a white pill with a green dot, same wording.
 - 2026-12-02 Ophthalmology pill now reads "For MD and DNB residents".
 - 2026-12-02 Pediatrics fold spacing loosened (logo, pill, headline, chips); form sits a little lower, button still inside the first screen at 375x812.
+- 2026-12-02 Ophthalmology fold spacing loosened the same way as Pediatrics; whole form still ends at 806px at 375x812.
