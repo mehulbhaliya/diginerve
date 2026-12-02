@@ -157,3 +157,5 @@ Notes for the team:
 - 2026-12-02 Pediatrics logo: fixed the "(NEET SS + INI SS)" text on the red band so it stays white and visible on the dark fold.
 - 2026-12-02 Pediatrics video block: bullets cut from 4 to 3 and shortened.
 - 2026-12-02 Feature block bullets shortened to 2-3 per block on Ophthalmology, Pediatrics and Orthopedics.
+- 2026-12-02 Orthopedics: fixed the hero/nav/sticky/closing CTAs (scrollToEl was undefined, so clicks threw an error); they now scroll to the form. Desktop hero now has the photo background with a dark overlay.
+- 2026-12-02 Headline test variants (noindex, same forms and tracking): /pediatrics-md-test/ ("Residency to Super-Specialty, One Pediatrics Course" with a "Led by Dr Piyush Gupta and 18 section editors" pill) and /ophthalmology-md-test/ ("Learn Ophthalmology the way it's examined." with a "Chief Editor: Dr N. Venkatesh Prajna" pill). Main pages unchanged.
