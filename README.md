@@ -171,3 +171,4 @@ Notes for the team:
 - 2026-12-02 Medicine, Dermatology and Surgery first fold: feature chips are back on mobile and the chief editors banner placeholder sits under them (Ortho order), with the form below. Form button now ends about 80px below the 812px line.
 - 2026-12-02 Medicine, Dermatology and Surgery first fold spacing evened out (logo, pill, headline, chips, banner, form).
 - 2026-12-02 Medicine, Dermatology and Surgery: chief editors banner placeholder is mobile only (hidden on desktop).
+- 2026-12-02 Medicine, Dermatology and Surgery: Dr. Wise banner image restored in the fourth feature block; the other three blocks stay placeholders.
