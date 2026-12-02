@@ -164,3 +164,4 @@ Notes for the team:
 - 2026-12-02 Ophthalmology fold spacing loosened the same way as Pediatrics; whole form still ends at 806px at 375x812.
 - 2026-12-02 Ophthalmology mobile course logo enlarged (about 36px to 46px tall); form still fits the first screen.
 - 2026-12-02 Orthopedics fold line under the banner now reads "Built on Essential Orthopedics: Principles and Practice and Campbell's Operative Orthopedics" (source: the course PPT chief editor slide).
+- 2026-12-02 Orthopedics desktop hero button is now amber like the other pages. Pediatrics: Dr. Surbhi Singhal testimonial restored (received from the learner, not yet on the website); wording is the version from the Pediatrics ads doc.
