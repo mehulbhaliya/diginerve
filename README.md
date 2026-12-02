@@ -165,3 +165,4 @@ Notes for the team:
 - 2026-12-02 Ophthalmology mobile course logo enlarged (about 36px to 46px tall); form still fits the first screen.
 - 2026-12-02 Orthopedics fold line under the banner now reads "Built on Essential Orthopedics: Principles and Practice and Campbell's Operative Orthopedics" (source: the course PPT chief editor slide).
 - 2026-12-02 Orthopedics desktop hero button is now amber like the other pages. Pediatrics: Dr. Surbhi Singhal testimonial restored (received from the learner, not yet on the website); wording is the version from the Pediatrics ads doc.
+- 2026-12-02 PENDING: Dr. Surbhi Singhal Pediatrics testimonial (photo saved as img4/p_t_surbhi.jpg in the scratchpad build files) is held off the page until her original wording is confirmed and it appears on the DigiNerve testimonials page.
