@@ -900,7 +900,19 @@ footer{background:var(--deep);color:#7E93AC;font-size:12px;padding:22px 22px 100
 .fold-lead2{margin:0 0 12px}
 .pills-m{gap:10px}
 .pills-m .pill{padding:10px 8px;font-size:13.5px;min-height:0}
-}</style></head>
+}</style><style id="polish-css">
+.fnote{margin:10px 0 0;text-align:center;font-size:12.5px;line-height:1.35;color:#6B7C93}
+.lf .fs:empty{display:none}
+.lf .lf-title{margin-bottom:14px}
+.pills .pill{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.24);border-radius:12px;font-weight:700}
+.pills .pill::before{content:"✓";color:#F5A623;font-weight:800;margin-right:7px}
+@media(max-width:899px){
+  .fold .fold-copy .fold-lead{font-size:11.5px;letter-spacing:.09em}
+  .fold-lead2{font-size:12.5px;font-weight:600;color:#B4C4D8;letter-spacing:.01em}
+  .pills-m{gap:9px}
+  .pills-m .pill{padding:11px 6px;font-size:13px;white-space:nowrap}
+}
+</style></head>
 <body>
 <div>
 
@@ -949,7 +961,7 @@ footer{background:var(--deep);color:#7E93AC;font-size:12px;padding:22px 22px 100
     <div class="fold-form" id="lead-form" data-reveal="">
       <div class="fcard lf" data-lf="hero">
         <h3 class="lf-title" data-r="head">Talk to a counsellor, free</h3>
-        <p class="fs" data-r="sub">Tell us your year. We'll map your plan.</p>
+        <p class="fs" data-r="sub"></p>
         <div data-v="1">
           <div class="prog-top"><span>Step 1 of 2</span><span>Your details</span></div>
           <div class="prog"><i></i></div>
@@ -965,6 +977,7 @@ footer{background:var(--deep);color:#7E93AC;font-size:12px;padding:22px 22px 100
           <div class="consent" data-r="consent"><span class="box off" data-r="box">&#10003;</span><p>Send it on WhatsApp and let a counsellor contact me.</p></div>
           <p class="err-msg" data-r="cerr">Please tick this so we can send the plan on WhatsApp.</p>
           <button type="button" class="btn btn-a btn-w" style="margin-top:16px" data-r="next">Get Course Guidance &rarr;</button>
+          <p class="fnote">No payment needed. A counsellor will reach out.</p>
           <p class="err-msg" data-r="oerr">Unable to send OTP right now. Please try again.</p>
         </div>
         <div data-v="2" hidden="">
@@ -1193,7 +1206,7 @@ footer{background:var(--deep);color:#7E93AC;font-size:12px;padding:22px 22px 100
     <div class="fgrid">
       <div class="fcard lf" data-lf="lower">
         <h3 class="lf-title" data-r="head">Talk to a counsellor, free</h3>
-        <p class="fs" data-r="sub">Tell us your year. We'll map your plan.</p>
+        <p class="fs" data-r="sub"></p>
         <div data-v="1">
           <div class="prog-top"><span>Step 1 of 2</span><span>Your details</span></div>
           <div class="prog"><i></i></div>
@@ -1209,6 +1222,7 @@ footer{background:var(--deep);color:#7E93AC;font-size:12px;padding:22px 22px 100
           <div class="consent" data-r="consent"><span class="box off" data-r="box">&#10003;</span><p>Send it on WhatsApp and let a counsellor contact me.</p></div>
           <p class="err-msg" data-r="cerr">Please tick this so we can send the plan on WhatsApp.</p>
           <button type="button" class="btn btn-a btn-w" style="margin-top:16px" data-r="next">Get Course Guidance &rarr;</button>
+          <p class="fnote">No payment needed. A counsellor will reach out.</p>
           <p class="err-msg" data-r="oerr">Unable to send OTP right now. Please try again.</p>
         </div>
         <div data-v="2" hidden="">
@@ -1383,7 +1397,7 @@ footer{background:var(--deep);color:#7E93AC;font-size:12px;padding:22px 22px 100
       f.v.forEach(function(p,i){ p.hidden = (i+1) !== view; });
       if(view === 1){
         f.head.textContent = 'Talk to a counsellor, free';
-        f.sub.textContent = 'Tell us your year. We'll map your plan.';
+        f.sub.textContent = '';
       } else if(view === 2){
         f.head.textContent = 'Almost done, one last step';
         f.sub.textContent = 'Your details are saved. Select your course and residency year to finish.';
