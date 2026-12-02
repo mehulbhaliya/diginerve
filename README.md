@@ -118,3 +118,4 @@ Notes for the team:
 
 ### Update 2 Dec 2026 (Ophthalmology feature blocks, PrepLadder-sized)
 - The "How we help busy residents" section is now five feature blocks on mobile, each about 570 to 675px tall (PrepLadder's are about 648px): a 280px image on top, a problem chip, the title, a metric line and four tick bullets. The blocks stack normally on mobile (no sticky stacking). New OSCE block with a typographic "100+" panel (no screen image was available). Bullets come from the live page and the Ophthalmology course PPT (Recent Advances and Ophthalmic Trauma modules, 6 OSCE demonstration videos, 95+ OSCE flashcards). The Dr. Wise block has three bullets because only three are verified.
+- OSCE block removed (it had no screen image). Four feature blocks remain; the OSCE line is a bullet again under "Practise the way you'll be examined" ("100+ OSCE stations: 6 videos and 95+ assessment-format stations"), replacing the "700+ Key References" bullet there.
