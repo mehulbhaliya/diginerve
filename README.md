@@ -162,3 +162,4 @@ Notes for the team:
 - 2026-12-02 Ophthalmology pill now reads "For MD and DNB residents".
 - 2026-12-02 Pediatrics fold spacing loosened (logo, pill, headline, chips); form sits a little lower, button still inside the first screen at 375x812.
 - 2026-12-02 Ophthalmology fold spacing loosened the same way as Pediatrics; whole form still ends at 806px at 375x812.
+- 2026-12-02 Ophthalmology mobile course logo enlarged (about 36px to 46px tall); form still fits the first screen.
