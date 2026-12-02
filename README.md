@@ -156,3 +156,4 @@ Notes for the team:
 - 2026-12-02 Pediatrics logo: swapped to the combined "Pediatrics Residency + SS (NEET SS + INI SS)" logo from the Pediatrics PPT (white-text version for the dark fold). Not yet confirmed by the design team; the Logo Registry still has no Pediatrics logos.
 - 2026-12-02 Pediatrics logo: fixed the "(NEET SS + INI SS)" text on the red band so it stays white and visible on the dark fold.
 - 2026-12-02 Pediatrics video block: bullets cut from 4 to 3 and shortened.
+- 2026-12-02 Feature block bullets shortened to 2-3 per block on Ophthalmology, Pediatrics and Orthopedics.
