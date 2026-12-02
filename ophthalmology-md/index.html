@@ -389,7 +389,7 @@ ul{list-style:none}
 .tile span{display:block;font-size:12.5px;color:var(--muted);margin-top:6px;line-height:1.5}
 .tile.hi{background:linear-gradient(165deg,#FFFCF6,#FFF7EC);border-color:#F3DCBC}
 .tile.hi .ic{background:#FEF2E2;border-color:#F3DCBC;color:var(--amber)}
-@media(max-width:899px){#tile-live-case{display:none}}
+@media(max-width:899px){#tile-live-case{display:block}}
 
 .facgrid{
   display:flex;gap:12px;max-width:1040px;margin:30px auto 0;overflow-x:auto;overscroll-behavior-x:contain;
@@ -1145,7 +1145,20 @@ footer{background:var(--deep);color:#7E93AC;font-size:12px;padding:22px 22px 100
 
 <section style="background:#F5F8FC;border-top:1px solid #E7EDF5;border-bottom:1px solid #E7EDF5" data-sec="">
   <div data-in="">
-    <div class="notes" style="margin-top:0" data-reveal="">
+    <div class="center" data-reveal="">
+      <div class="eyebrow">More than video lectures</div>
+      <h2 class="h2">Everything you practise with</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="tiles" style="margin-top:32px">
+      <div class="tile" data-reveal="" data-reveal-delay="150"><div class="ic">&#9636;</div><b>Surgical technique videos</b><span>See each step before you assist it.</span></div>
+      <div class="tile" data-reveal="" data-reveal-delay="200"><div class="ic">&#8997;</div><b>290+ Diagnosis &amp; Treatments</b><span>Disease insights you can check in seconds.</span></div>
+      <div class="tile" data-reveal="" data-reveal-delay="250"><div class="ic">&#8478;</div><b>150+ drug chart entries</b><span>A drug formulary built for ophthalmology.</span></div>
+      <div class="tile" data-reveal="" data-reveal-delay="300"><div class="ic">&#10022;</div><b>Ask Dr. Wise</b><span>Your digital study companion, any hour.</span></div>
+      <div class="tile" data-reveal="" data-reveal-delay="350"><div class="ic">&#9678;</div><b>700+ Key References</b><span>Quick links to the evidence behind each topic.</span></div>
+      <div class="tile" id="tile-live-case" data-reveal="" data-reveal-delay="400"><div class="ic">&#9673;</div><b>Regular Live Classes</b><span>Discussions with experts on key topics.</span></div>
+    </div>
+    <div class="notes" style="margin-top:34px" data-reveal="">
       <div>
         <h3>Ophthalmology MD Printed Notes</h3>
         <hr>
