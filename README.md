@@ -149,3 +149,4 @@ Notes for the team:
 - 2026-12-02 Pediatrics editors: Chief Editor is now the first card of the same swipe rail, followed by 14 section cards, each editor with a photo (13 official photos from the DigiNerve Pediatrics course page; initials for Dr Dheeraj Shah, Dr Rakesh Lodha, Dr Siddarth Ramji, Dr Sushil Kabra and Dr Narendra Bagri, who have no photo on that page).
 - 2026-12-02 Feature block images replaced with the new app screens: Ophthalmology (video index, test series, clinical case question), Pediatrics (video index, test series, quiz question), Orthopedics (video index, question screen).
 - 2026-12-02 Pediatrics editors: section titles removed; one centered card per person (photo, name, credentials) in the same rail, Chief Editor first. Dr Rakesh Lodha now appears once.
+- 2026-12-02 Pediatrics editors without a photo now show a doctor icon avatar instead of initials.
