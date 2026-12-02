@@ -142,3 +142,4 @@ Notes for the team:
 - 2026-12-02 Pediatrics fold: "Start here." moved to its own third line; mobile fold spacing tightened so the form still ends at 808px.
 - 2026-12-02 Orthopedics: same research-led polish as Ophthalmology and Pediatrics, keeping the OBGYN-style layout and no form in the first fold. New headline "Preparing for Orthopedics MS, NEET SS or INI SS? Start here.", four tick chips, trimmed block images with verified Ortho bullets, six non-repeating tiles, shorter headings, "Talk to a counsellor, free" lower form header.
 - 2026-12-02 Orthopedics banner image: stat tiles changed from 6,000+ questions / 100+ OSCEs to 5,750+ questions / 430+ OSCEs to match the stats row. CTA colours unchanged.
+- 2026-12-02 Orthopedics mobile fold: photo background (AI-generated orthopedic desk scene, no text or people) with the same navy overlay as Ophthalmology and Pediatrics. Desktop unchanged.
