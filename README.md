@@ -159,3 +159,4 @@ Notes for the team:
 - 2026-12-02 Feature block bullets shortened to 2-3 per block on Ophthalmology, Pediatrics and Orthopedics.
 - 2026-12-02 Orthopedics: fixed the hero/nav/sticky/closing CTAs (scrollToEl was undefined, so clicks threw an error); they now scroll to the form. Desktop hero now has the photo background with a dark overlay.
 - 2026-12-02 Headline test variants removed (not approved). Pediatrics and Ophthalmology keep their headlines; the call-out line above the headline is now a white pill with a green dot, same wording.
+- 2026-12-02 Ophthalmology pill now reads "For MD and DNB residents".
