@@ -137,3 +137,5 @@ Notes for the team:
 ### Update 2 Dec 2026 (Preview notes button)
 - All three pages (Ophthalmology, Pediatrics, Orthopedics) now have a "Preview notes" button in the printed notes card. It opens `sample-notes.pdf` in a new tab and pushes a `notes_preview` dataLayer event.
 - The PDF is a placeholder: "A Clinical Approach to a Child with Intellectual Disability" (10 pages, Pediatrics topic, DigiNerve notes). Replace `sample-notes.pdf` in each page folder with the real specialty notes when the content team sends them (same file name, nothing else to change). Until then the Ophthalmology and Orthopedics pages preview an off-specialty sample.
+
+- 2026-12-02 Pediatrics fold: call-out "For residents and SS aspirants", headline "Preparing for Pediatrics MD, NEET SS or INI SS? Start here." (mobile h1 25px so the form ends at 798px).
