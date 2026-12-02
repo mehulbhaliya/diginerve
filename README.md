@@ -152,3 +152,4 @@ Notes for the team:
 - 2026-12-02 Pediatrics editors without a photo now show a doctor icon avatar instead of initials.
 - 2026-12-02 Pediatrics testimonials: replaced the reworded quotes with the learners' own words from the official DigiNerve testimonials page (Dr. Raveendran, Dr. Sudipta Debnath), shortened by dropping whole sentences, marked with an ellipsis. Removed the Surbhi Singhal quote because no public source was found.
 - 2026-12-02 Pediatrics testimonials shortened further (still the learners' own words).
+- 2026-12-02 Pediatrics numbers now follow the combined course page (Pediatrics Residency + SS, Version 2): 550+ hours, 745+ topics, 5,600+ QBank, 600+ recalls, 1,490+ key references, NEET SS-pattern tests; FAQ and page title updated. Ophthalmology numbers verified against the live course page; drug chart corrected from 150+ to 155+.
