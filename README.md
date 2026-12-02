@@ -127,3 +127,4 @@ Notes for the team:
 ### Update 2 Dec 2026 (Ophthalmology: fewer repeats, tighter headings)
 - Removed the "Everything you practise with" box grid (it repeated the stats strip and the feature blocks). The printed notes card stays on its own. Removed the two lead lines under the faculty and testimonial headings.
 - Headings tightened: "Sample lecture / Watch a lecture first", "Your faculty / Meet your Chief Editor", "Resident reviews / What residents say". The page is about 8,300px tall on mobile.
+- Pediatrics: same cleanup as Ophthalmology. The "Everything you practise with" box grid and the two lead lines are gone; the printed notes card stays; headings are now "Sample lecture / Watch a lecture first", "Your faculty / Meet your Chief Editor" and "Resident reviews / What residents say". The page is about 8,600px tall on mobile.
