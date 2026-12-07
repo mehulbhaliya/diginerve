@@ -508,7 +508,7 @@ footer img{height:28px;width:auto}
     var cb = document.getElementById('cdbar'); if(cb) cb.style.display = early ? '' : 'none';
     var ug = document.querySelector('.js-urg'); if(ug && !early) ug.textContent = 'Early-bird has ended.';
     var sb = document.getElementById('seatbar');
-    if(sb){ if(CONFIG.seatsTaken != null && CONFIG.seatsTaken >= 0){ var left2 = Math.max(CONFIG.seatsTotal - CONFIG.seatsTaken, 0); sb.hidden = false; sb.textContent = left2 > 0 ? ('Only '+left2+' of '+CONFIG.seatsTotal+' seats left') : 'Seats are full. Join the waitlist on WhatsApp.'; } else { sb.hidden = true; } }
+    if(sb){ if(CONFIG.seatsTaken != null && CONFIG.seatsTaken >= 0){ var left2 = Math.max(CONFIG.seatsTotal - CONFIG.seatsTaken, 0); sb.hidden = false; sb.textContent = left2 > 0 ? ('Only '+left2+' of '+CONFIG.seatsTotal+' seats left') : 'Seats are full. Join the waitlist on WhatsApp.'; } else { sb.hidden = false; sb.textContent = 'Limited to '+CONFIG.seatsTotal+' seats. Allotted in order of booking.'; } }
     var was = document.querySelector('.js-fee-was'); if(was) was.style.display = early ? '' : 'none';
     var note = document.querySelector('.js-fee-note'); if(!early && note) note.textContent = 'Registration fee. The early-bird price has ended. 60 seats.';
     var txt = '';
